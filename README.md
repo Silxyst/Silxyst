@@ -116,7 +116,7 @@ Every project I build is designed to make virtual racing and streaming feel **mo
 | **Languages & Frameworks** | **Tools** | **Engines & Platforms** |
 |:---:|:---:|:---:|
 | ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white) | ![Assetto Corsa](https://img.shields.io/badge/Assetto%20Corsa-2F2F2F?style=flat) |
-| ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) | ![3ds Max](https://img.shields.io/badge/3ds%20Max-6DC664?style=flat&logo=autodesk&logoColor=white) | ![OBS Studio](https://img.shields.io/badge/OBS%20Studio-302F31?style=flat) ![Custom Shaders Patch](https://img.shields.io/badge/CSP-3C8DFF?style=flat&logo=github&logoColor=white) |
+| ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) | ![3ds Max](https://img.shields.io/badge/3ds%20Max-6DC664?style=flat&logo=autodesk&logoColor=white) | ![Custom Shaders Patch](https://img.shields.io/badge/CSP-3C8DFF?style=flat&logo=github&logoColor=white) |
 
 </div>
 
