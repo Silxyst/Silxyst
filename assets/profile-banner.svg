@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11151a"/><stop offset=".55" stop-color="#202a2c"/><stop offset="1" stop-color="#343039"/></linearGradient>
+  <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d8d2c3"/><stop offset="1" stop-color="#89918a"/></linearGradient>
+  <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d6d0c3" opacity=".22"/></pattern>
+  <pattern id="lines" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path d="M0 0V12" stroke="#d6d0c3" stroke-width="1" opacity=".1"/></pattern>
+  <clipPath id="circle"><circle cx="930" cy="170" r="132"/></clipPath>
+</defs>
+<rect width="1200" height="360" fill="url(#bg)"/>
+<rect width="1200" height="360" fill="url(#lines)"/>
+<path d="M0 300L350 210 540 360H0Z" fill="#161b20" opacity=".8"/>
+<path d="M0 0H1200V360H0Z" fill="none" stroke="#a9a99c" stroke-opacity=".35" stroke-width="2"/>
+<path d="M38 38H1162V322H38Z" fill="none" stroke="#a9a99c" stroke-opacity=".2"/>
+<circle cx="930" cy="170" r="137" fill="none" stroke="#b4b1a4" stroke-opacity=".42"/>
+<circle cx="930" cy="170" r="124" fill="url(#moon)"/>
+<g clip-path="url(#circle)">
+  <rect x="790" y="35" width="280" height="280" fill="url(#dots)"/>
+  <path d="M800 360Q810 250 865 225L902 205 920 154 1000 154 1020 215Q1090 252 1100 360Z" fill="#20252a"/>
+  <path d="M865 190Q858 112 926 90Q1005 85 1020 163L1000 206 968 177 941 190 908 178 889 212Z" fill="#17191d"/>
+  <path d="M904 155Q930 125 979 145L991 181 973 207 928 213 899 190Z" fill="#b6b0a2"/>
+  <path d="M901 153L883 174 900 169M978 151L997 173 979 168" fill="none" stroke="#24282b" stroke-width="8" stroke-linecap="round"/>
+  <path d="M918 178L931 175M958 176L971 179" stroke="#34383a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M943 186L936 198 950 201" fill="none" stroke="#555b57" stroke-width="2"/>
+  <path d="M892 215L925 232 963 224 992 207" fill="none" stroke="#777c73" stroke-width="2" opacity=".7"/>
+  <path d="M824 290L890 230 925 253 960 225 1044 304" fill="none" stroke="#a85f52" stroke-width="3" opacity=".8"/>
+  <path d="M820 330L885 258 935 281 1000 247 1080 326" fill="#171c20" opacity=".8"/>
+</g>
+<path d="M780 0L760 360M1090 0L1070 360" stroke="#c4bdae" stroke-opacity=".15"/>
+<text x="82" y="115" fill="#d8d2c5" font-family="Georgia,serif" font-size="18" letter-spacing="7">A PERSONAL ARCHIVE</text>
+<text x="76" y="202" fill="#eee9df" font-family="Georgia,serif" font-size="76" letter-spacing="5">SILXYST</text>
+<path d="M82 226H540" stroke="#a96d61" stroke-width="3"/>
+<text x="84" y="267" fill="#c3c0b5" font-family="Arial,sans-serif" font-size="17" letter-spacing="4">CODE  /  SPEED  /  IMAGINATION</text>
+<text x="84" y="304" fill="#8e9a91" font-family="Georgia,serif" font-size="14" font-style="italic">静かな情熱 · quiet passion</text>
+<text x="1100" y="335" text-anchor="end" fill="#bcb6aa" font-family="monospace" font-size="11" letter-spacing="3">VOL. 01 — 2026</text>
+</svg>
