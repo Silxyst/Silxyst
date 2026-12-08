@@ -1,119 +1,96 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Silxyst/Silxyst/main/assets/profile-banner.svg" width="100%" alt="Silxyst original anime-inspired banner"/>
+<img src="https://frieren-anime.jp/wp-content/uploads/2023/09/f_g-1024x721.jpg" width="100%" alt="Frieren and her companions resting together — official anime artwork"/>
 
 <br/>
 
-**Creator · Simracing · Developer**
+# SILXYST
 
-[![YouTube](https://img.shields.io/badge/YouTube-34383A?style=flat-square&logo=youtube&logoColor=C9C4B8)](https://www.youtube.com/@sil_xyst)
-[![Twitch](https://img.shields.io/badge/Twitch-34383A?style=flat-square&logo=twitch&logoColor=C9C4B8)](https://www.twitch.tv/sil_xyst)
-[![Instagram](https://img.shields.io/badge/Instagram-34383A?style=flat-square&logo=instagram&logoColor=C9C4B8)](https://www.instagram.com/sill.xyst)
-[![Links](https://img.shields.io/badge/Links-34383A?style=flat-square&logo=linktree&logoColor=C9C4B8)](https://linktr.ee/SilXyst)
+*“The journey is made of the little moments along the way.”*
+
+**A personal corner for things I build, learn and leave behind.**
+
+[YouTube](https://www.youtube.com/@sil_xyst)　·　[Twitch](https://www.twitch.tv/sil_xyst)　·　[Instagram](https://www.instagram.com/sill.xyst)　·　[Links](https://linktr.ee/SilXyst)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://media1.tenor.com/m/Iw6VGO7BakMAAAAd/frieren-anime.gif" width="32%" alt="Frieren anime landscape GIF"/>
+<img src="https://media1.tenor.com/m/Gdz9PTBbAaAAAAAd/frieren-anime.gif" width="32%" alt="Frieren anime flower field GIF"/>
+<img src="https://media1.tenor.com/m/9sNiQM7l5QUAAAAd/fern-frieren-beyond-journey%27s-end.gif" width="32%" alt="Fern anime GIF"/>
+
+<sub>little scenes from a long journey · GIFs via Tenor</sub>
 
 </div>
 
 ---
 
-### 01 / PROFILE
+### ✦ A LITTLE ABOUT ME
 
-I build tools, mods and visual experiences around **Assetto Corsa**, simracing and digital production.
+I like making things that bring ideas to life. Most of my time goes into **simracing, Assetto Corsa, software and visual experiments**.
 
-- Race systems, HUDs and broadcast tools
-- 3D modeling and visual design
-- Lua, Python and desktop applications
+Some days it's a tool for a race. Some days it's a new interface, a small fix, or an idea that refuses to leave my head.
+
+I enjoy the process as much as the result.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=lua,python,blender,git,github,windows,vscode&theme=dark" alt="Technology stack"/>
+<img src="https://frieren-anime.jp/wp-content/uploads/2023/08/g8-1024x723.jpg" width="82%" alt="Frieren, Fern and Stark — official character visual"/>
+
+<sub>keep moving, even when the road is quiet.</sub>
 
 </div>
 
-### 02 / SELECTED PROJECTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Silxyst/RACE.TV">
-<img src="https://raw.githubusercontent.com/Silxyst/RACE.TV/master/docs/race-hero.svg" width="100%" alt="RACE.TV preview"/>
-</a>
-
-**RACE.TV**
-
-Broadcast HUD for Assetto Corsa, built for multiclass racing and OBS production.
-
-[Repository ↗](https://github.com/Silxyst/RACE.TV)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Silxyst/obs-ghost-chat">
-<img src="https://raw.githubusercontent.com/Silxyst/obs-ghost-chat/main/assets/obs-ghost-chat-hero.svg" width="100%" alt="OBS Ghost Chat preview"/>
-</a>
-
-**OBS Ghost Chat**
-
-An in-game chat overlay designed for simracing streams.
-
-[Repository ↗](https://github.com/Silxyst/obs-ghost-chat)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Silxyst/ApexFlow">
-<img src="https://raw.githubusercontent.com/Silxyst/ApexFlow/master/assets/apex-hero.svg" width="100%" alt="ApexFlow preview"/>
-</a>
-
-**ApexFlow**
-
-AI and race-control systems focused on strategy and race management.
-
-[Repository ↗](https://github.com/Silxyst/ApexFlow)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Silxyst/PaintShop-Fix">
-<img src="https://raw.githubusercontent.com/Silxyst/PaintShop-Fix/main/docs/screenshots/pintando.png" width="100%" alt="PaintShop Fix screenshot"/>
-</a>
-
-**PaintShop Fix**
-
-In-game painting tools, with layers, autosave and project files.
-
-[Repository ↗](https://github.com/Silxyst/PaintShop-Fix)
-
-</td>
-</tr>
-</table>
+### ✧ THINGS I WORK WITH
 
 <div align="center">
 
-[![LumiDRS](https://img.shields.io/badge/LumiDRS-DRS%20Assistant-34383A?style=flat-square&labelColor=202528)](https://github.com/Silxyst/LumiDRS)
-[![AC Engineer Sally](https://img.shields.io/badge/AC%20Engineer%20Sally-Race%20Engineer-34383A?style=flat-square&labelColor=202528)](https://github.com/Silxyst/AC-Engineer-Sally)
-
-</div>
-
-### 03 / GITHUB LOG
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=Silxyst&show_icons=true&hide_border=true&bg_color=171b1d&title_color=b9b6a9&text_color=d0cec5&icon_color=8f9b91&rank_icon=github" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Silxyst&layout=compact&hide_border=true&bg_color=171b1d&title_color=b9b6a9&text_color=d0cec5&langs_count=6" alt="Top languages"/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Silxyst&hide_border=true&background=171b1d&ring=9a8178&fire=b18a7b&currStreakLabel=b9b6a9&sideLabels=d0cec5&currStreakNum=eee9df&sideNums=eee9df&dates=858b85" alt="Contribution streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Silxyst&bg_color=171b1d&color=d0cec5&line=9a8178&point=b9b6a9&area=true&hide_border=true" alt="Contribution graph"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Silxyst&theme=onedark&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies"/>
+<img src="https://skillicons.dev/icons?i=lua,python,blender,git,github,windows,vscode&theme=light" alt="Lua, Python, Blender, Git, GitHub, Windows and VS Code"/>
 
 <br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=Silxyst&label=VISITORS&color=555d58&style=flat-square)
+<sub>Lua · Python · Blender · Assetto Corsa · OBS · desktop tools</sub>
 
-*Quiet work. Lasting impact.*
+</div>
+
+### ✦ NOTES FROM THE WORKBENCH
+
+A few things I've made along the way. No showcase wall, just a small travel log.
+
+- [RACE.TV](https://github.com/Silxyst/RACE.TV) — broadcast tools and HUD experiments for Assetto Corsa
+- [OBS Ghost Chat](https://github.com/Silxyst/obs-ghost-chat) — an in-game chat overlay for streaming
+- [ApexFlow](https://github.com/Silxyst/ApexFlow) — AI-assisted race control and strategy ideas
+- [PaintShop Fix](https://github.com/Silxyst/PaintShop-Fix) — improvements to the in-game painting workflow
+- [LumiDRS](https://github.com/Silxyst/LumiDRS) — a DRS assistant
+- [AC Engineer Sally](https://github.com/Silxyst/AC-Engineer-Sally) — a virtual race engineer
+
+<div align="center">
+
+<img src="https://frieren-anime.jp/wp-content/uploads/2023/11/g-1.jpg" width="76%" alt="Frieren, Fern and Stark together — official character visual"/>
+
+</div>
+
+### ✧ ACTIVITY
+
+<div align="center">
+
+<img width="48%" src="https://github-readme-stats-fast.vercel.app/api?username=Silxyst&show_icons=true&hide_border=true&bg_color=transparent&title_color=8c9b9a&text_color=8b8b83&icon_color=a8aaa0&rank_icon=github" alt="GitHub statistics"/>
+<img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Silxyst&layout=compact&hide_border=true&bg_color=transparent&title_color=8c9b9a&text_color=8b8b83&langs_count=5" alt="Top languages"/>
+
+<img width="94%" src="https://github-readme-activity-graph.vercel.app/graph?username=Silxyst&bg_color=ffffff00&color=8b8b83&line=9aa9a0&point=b7a98b&area=true&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
+
+<div align="center">
+
+<sub>profile art: official <a href="https://frieren-anime.jp/special/gallery/">Frieren: Beyond Journey's End gallery</a> · GIFs: <a href="https://tenor.com/search/frieren-gifs">Tenor</a></sub>
+
+<br/>
+
+*静かな旅を続けよう。*  
+*Keep walking. There is still more to see.*
 
 </div>
