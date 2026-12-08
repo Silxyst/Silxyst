@@ -92,10 +92,10 @@ A community fix for in-game painting, with layers, autosave and project files.
 <div align="center">
 
 <a href="https://github.com/Silxyst/LumiDRS">
-<img src="https://img.shields.io/badge/LumiDRS-DRS%20Assistant-202638?style=for-the-badge&logo=速度&logoColor=white" alt="LumiDRS"/>
+<img src="https://img.shields.io/badge/LumiDRS-DRS%20Assistant-202638?style=for-the-badge" alt="LumiDRS"/>
 </a>
 <a href="https://github.com/Silxyst/AC-Engineer-Sally">
-<img src="https://img.shields.io/badge/AC%20Engineer%20Sally-Race%20Engineer-202638?style=for-the-badge&logo= racing&logoColor=white" alt="AC Engineer Sally"/>
+<img src="https://img.shields.io/badge/AC%20Engineer%20Sally-Race%20Engineer-202638?style=for-the-badge" alt="AC Engineer Sally"/>
 </a>
 
 </div>
