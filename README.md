@@ -35,6 +35,8 @@
 
 <a href="https://github.com/Silxyst/ApexFlow"><img src="https://raw.githubusercontent.com/Silxyst/Silxyst/main/assets/project-apexflow.svg" width="100%" alt="ApexFlow — thinking AI and race-control systems for Assetto Corsa."/></a>
 
+<a href="https://github.com/Silxyst/ESR-Rolling-Start"><img src="https://raw.githubusercontent.com/Silxyst/Silxyst/main/assets/project-esr.svg" width="100%" alt="ESR Rolling Start — multiclass rolling-start race control for Assetto Corsa."/></a>
+
 <p align="center">
   <a href="https://github.com/Silxyst/obs-ghost-chat"><img src="https://img.shields.io/badge/OBS_GHOST_CHAT-EXPLORE-35101F?style=for-the-badge&labelColor=160A10&logo=github&logoColor=F4DCE6" alt="OBS Ghost Chat repository"/></a>
   <a href="https://github.com/Silxyst/PaintShop-Fix"><img src="https://img.shields.io/badge/PAINTSHOP_FIX-EXPLORE-35101F?style=for-the-badge&labelColor=160A10&logo=github&logoColor=F4DCE6" alt="PaintShop Fix repository"/></a>
