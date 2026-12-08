@@ -1,55 +1,65 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Silxyst/Silxyst/main/assets/profile-banner.svg" width="100%" alt="Silxyst — original dusk landscape banner"/>
+<img src="https://raw.githubusercontent.com/Silxyst/Silxyst/main/assets/profile-banner.svg" width="100%" alt="Silxyst animated fantasy landscape banner"/>
 
 <br/>
 
-[YouTube](https://www.youtube.com/@sil_xyst)　/　[Twitch](https://www.twitch.tv/sil_xyst)　/　[Instagram](https://www.instagram.com/sill.xyst)　/　[Links](https://linktr.ee/SilXyst)
+<a href="https://www.youtube.com/@sil_xyst">YouTube</a>　·　
+<a href="https://www.twitch.tv/sil_xyst">Twitch</a>　·　
+<a href="https://www.instagram.com/sill.xyst">Instagram</a>　·　
+<a href="https://linktr.ee/SilXyst">Links</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=400&size=16&duration=3500&pause=1100&color=9BAE9D&center=true&vCenter=true&width=560&lines=Building+things+for+the+digital+paddock;Software+%C2%B7+Simracing+%C2%B7+Visual+craft;Always+learning%2C+always+making" alt="Animated profile tagline"/>
 
 </div>
 
-<br/>
-
-## PROFILE
-
-I build software and visual tools around **simracing, Assetto Corsa and digital production**. My work moves between practical utilities, race interfaces and small experiments in design.
-
-I value thoughtful details, useful tools and work that feels considered.
-
-<p align="right"><sub>BASED IN THE DIGITAL PADDOCK · ALWAYS IN PROGRESS</sub></p>
-
 ---
 
-## FOCUS
+<table>
+<tr>
+<td width="58%" valign="top">
 
-| SOFTWARE | SIMRACING | VISUALS |
-|:--|:--|:--|
-| Lua · Python · desktop tools | Assetto Corsa · race systems · OBS | Blender · interface design · 3D |
+### PROFILE
 
-<div align="center">
+I build software and visual tools around **simracing, Assetto Corsa and digital production**. My work moves between practical utilities, race interfaces and experiments in design.
+
+I care about considered details, useful tools and the craft behind a finished product.
+
+</td>
+<td width="42%" valign="top">
+
+### CURRENT TOOLKIT
 
 <img src="https://skillicons.dev/icons?i=lua,python,blender,git,github,vscode&theme=dark" alt="Lua, Python, Blender, Git, GitHub and VS Code"/>
 
-</div>
+<sub>Lua · Python · Blender · Assetto Corsa · OBS</sub>
 
-## SELECTED WORK
+</td>
+</tr>
+</table>
 
-A few projects live across my repositories: [RACE.TV](https://github.com/Silxyst/RACE.TV), [OBS Ghost Chat](https://github.com/Silxyst/obs-ghost-chat), [ApexFlow](https://github.com/Silxyst/ApexFlow), [PaintShop Fix](https://github.com/Silxyst/PaintShop-Fix), [LumiDRS](https://github.com/Silxyst/LumiDRS) and [AC Engineer Sally](https://github.com/Silxyst/AC-Engineer-Sally).
+## A FEW THINGS I'VE MADE
 
----
+A quiet index of work, rather than a project showcase:
 
-## VISUAL JOURNAL
+[RACE.TV](https://github.com/Silxyst/RACE.TV)　·　
+[OBS Ghost Chat](https://github.com/Silxyst/obs-ghost-chat)　·　
+[ApexFlow](https://github.com/Silxyst/ApexFlow)　·　
+[PaintShop Fix](https://github.com/Silxyst/PaintShop-Fix)　·　
+[LumiDRS](https://github.com/Silxyst/LumiDRS)　·　
+[AC Engineer Sally](https://github.com/Silxyst/AC-Engineer-Sally)
 
-A small nod to the quiet atmosphere, landscapes and passing moments of *Frieren: Beyond Journey's End*.
+## A WORLD I KEEP COMING BACK TO
 
 <div align="center">
 
-<img src="https://frieren-anime.jp/wp-content/uploads/2026/09/g2-1-1024x723.jpg" width="49%" alt="Official Frieren third anniversary group artwork"/>
-<img src="https://frieren-anime.jp/wp-content/uploads/2023/09/f_g-1024x721.jpg" width="49%" alt="Official Frieren party artwork"/>
+<img src="https://frieren-anime.jp/wp-content/uploads/2023/09/f_g-1024x721.jpg" width="100%" alt="Frieren: Beyond Journey's End official artwork"/>
+
+<sub>Inspired by the quiet landscapes, timeworn places and gentle atmosphere of <i>Frieren: Beyond Journey's End</i>.</sub>
 
 </div>
-
-<sub>Artwork: official <a href="https://frieren-anime.jp/special/gallery/">Frieren anime gallery</a>.</sub>
 
 ## GITHUB ACTIVITY
 
@@ -60,10 +70,14 @@ A small nod to the quiet atmosphere, landscapes and passing moments of *Frieren:
 
 <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Silxyst&bg_color=0d1117&color=c5c8bd&line=8f9f91&point=c8b99b&area=true&hide_border=true" alt="GitHub contribution activity"/>
 
+<img src="https://github-profile-trophy.vercel.app/?username=Silxyst&theme=onedark&no-frame=true&no-bg=true&row=1&column=6" width="96%" alt="GitHub trophies"/>
+
 </div>
 
 <div align="center">
 
-<sub>© SILXYST　/　A PERSONAL ARCHIVE</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:202d32,50:68776e,100:b4a78c&height=110&section=footer" width="100%" alt="Animated gradient footer"/>
+
+<sub>© SILXYST　/　A PERSONAL DIGITAL JOURNAL</sub>
 
 </div>
