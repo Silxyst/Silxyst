@@ -29,10 +29,10 @@
   </a>
   <br/><br/>
   <a href="https://github.com/Silxyst/obs-ghost-chat/releases/latest">
-    <img src="https://img.shields.io/github/v/release/Silxyst/obs-ghost-chat?style=for-the-badge&label=OBS%20Ghost%20Chat%20Download%20.EXE&color=1f6feb" alt="OBS Ghost Chat Release" />
+    <img src="https://img.shields.io/badge/Download_OBSGhostChat.exe-v1.2.0-1f6feb?style=for-the-badge&logo=windows&logoColor=white" alt="OBS Ghost Chat Release" />
   </a>
   <a href="https://github.com/Silxyst/obs-ghost-chat">
-    <img src="https://img.shields.io/github/stars/Silxyst/obs-ghost-chat?style=for-the-badge&color=58a6ff&labelColor=0d1117" alt="OBS Ghost Chat Stars" />
+    <img src="https://img.shields.io/badge/GitHub-obs--ghost--chat-58a6ff?style=for-the-badge&logo=github&logoColor=white" alt="OBS Ghost Chat Repo" />
   </a>
 </div>
 
@@ -44,7 +44,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/Silxyst/obs-ghost-chat">
-        <img src="https://img.shields.io/badge/👻%20OBS%20Ghost%20Chat-In--Game%20Overlay-1f6feb?style=for-the-badge&logoColor=white" alt="OBS Ghost Chat" />
+        <img src="https://img.shields.io/badge/OBS%20Ghost%20Chat-In--Game%20Overlay-1f6feb?style=for-the-badge" alt="OBS Ghost Chat" />
       </a>
       <br/>
       <sub><strong>Capture-Invisible</strong> • Click-Through • Twitch / YT / Kick</sub>
@@ -76,7 +76,7 @@
   <tr>
     <td align="center" width="50%">
       <a href="https://github.com/Silxyst/LumiDRS">
-        <img src="https://img.shields.io/badge/💨%20LumiDRS-DRS%20Assistant-22c55e?style=for-the-badge&logoColor=white" alt="LumiDRS" />
+        <img src="https://img.shields.io/badge/LumiDRS-DRS%20Assistant-22c55e?style=for-the-badge" alt="LumiDRS" />
       </a>
       <br/>
       <sub><strong>State Machine</strong> • Dashboard • F1 Inspired</sub>
@@ -115,8 +115,8 @@ Every project I build is designed to make virtual racing and streaming feel **mo
 
 | **Languages & Frameworks** | **Tools** | **Engines & Platforms** |
 |:---:|:---:|:---:|
-| ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white) | ![Assetto Corsa](https://img.shields.io/badge/Assetto%20Corsa-2F2F2F?style=flat&logo=game&logoColor=white) |
-| ![Qt / PySide6](https://img.shields.io/badge/PySide6%20%2F%20Qt-41CD52?style=flat&logo=qt&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) | ![3ds Max](https://img.shields.io/badge/3ds%20Max-6DC664?style=flat&logo=autodesk&logoColor=white) | ![OBS Studio](https://img.shields.io/badge/OBS%20Studio-302F31?style=flat&logo=obsstudio&logoColor=white) ![Custom Shaders Patch](https://img.shields.io/badge/CSP-3C8DFF?style=flat&logo=github&logoColor=white) |
+| ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) | ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white) | ![Assetto Corsa](https://img.shields.io/badge/Assetto%20Corsa-2F2F2F?style=flat) |
+| ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat&logo=python&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) | ![3ds Max](https://img.shields.io/badge/3ds%20Max-6DC664?style=flat&logo=autodesk&logoColor=white) | ![OBS Studio](https://img.shields.io/badge/OBS%20Studio-302F31?style=flat) ![Custom Shaders Patch](https://img.shields.io/badge/CSP-3C8DFF?style=flat&logo=github&logoColor=white) |
 
 </div>
 
