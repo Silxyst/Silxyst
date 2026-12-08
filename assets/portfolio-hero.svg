@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440">
+<defs>
+ <radialGradient id="bg" cx="78%" cy="28%" r="90%"><stop stop-color="#35101f"/><stop offset=".55" stop-color="#190b12"/><stop offset="1" stop-color="#10070c"/></radialGradient>
+ <linearGradient id="accent"><stop stop-color="#f4dce6"/><stop offset=".5" stop-color="#d98aa9"/><stop offset="1" stop-color="#7d2548"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#a33c67" stop-opacity=".45"/><stop offset="1" stop-color="#a33c67" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#d98aa9" stroke-opacity=".09"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<style>
+.m{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.s{font-family:Arial,Helvetica,sans-serif}.ser{font-family:Georgia,serif}
+.reveal{animation:up 1.1s cubic-bezier(.16,1,.3,1) both}.d1{animation-delay:.2s}.d2{animation-delay:.45s}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.trace{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4s ease forwards,flow 8s linear 4s infinite}
+@keyframes draw{to{stroke-dashoffset:0}}@keyframes flow{to{stroke-dashoffset:-900}}
+.pulse{animation:pulse 3s ease-in-out infinite}@keyframes pulse{50%{opacity:.3;transform:scale(.86)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important}}
+</style>
+<rect width="1200" height="440" rx="20" fill="url(#bg)"/><rect width="1200" height="440" fill="url(#grid)"/>
+<ellipse cx="930" cy="200" rx="310" ry="260" fill="url(#glow)" filter="url(#blur)"/>
+<g fill="none" stroke="#d98aa9" stroke-opacity=".24"><circle cx="930" cy="210" r="168" stroke-dasharray="2 10"><animateTransform attributeName="transform" type="rotate" from="0 930 210" to="360 930 210" dur="90s" repeatCount="indefinite"/></circle><circle cx="930" cy="210" r="132"/><circle cx="930" cy="210" r="202" stroke-dasharray="1 14"/></g>
+<path d="M710 355 C790 355 785 290 850 290 S920 340 980 270 S1050 175 1150 175" fill="none" stroke="#7d2548" stroke-width="13" opacity=".2" filter="url(#blur)"/>
+<path class="trace" d="M710 355 C790 355 785 290 850 290 S920 340 980 270 S1050 175 1150 175" fill="none" stroke="url(#accent)" stroke-width="2.4"/>
+<g class="pulse" fill="#f4dce6"><circle cx="850" cy="290" r="3"/><circle cx="980" cy="270" r="3"/><circle cx="1150" cy="175" r="3"/></g>
+<g class="reveal">
+<text x="62" y="66" class="m" font-size="13" letter-spacing="4" fill="#d98aa9">INDEPENDENT CREATOR / DIGITAL SYSTEMS</text>
+<text x="55" y="178" class="ser" font-size="86" fill="#fff4f7" letter-spacing="-3">SILXYST</text>
+<rect x="62" y="207" width="430" height="2" fill="url(#accent)"/>
+<text x="62" y="258" class="s" font-size="22" fill="#e8cbd6">Building tools for the digital paddock.</text>
+<text x="62" y="296" class="m" font-size="13" letter-spacing="2" fill="#bba3ad">SOFTWARE  /  SIMRACING  /  VISUAL SYSTEMS</text>
+</g>
+<g class="reveal d1">
+<rect x="820" y="90" width="300" height="236" rx="12" fill="#160a10" fill-opacity=".82" stroke="#a94d70" stroke-opacity=".5"/>
+<text x="846" y="125" class="m" font-size="11" letter-spacing="2" fill="#d98aa9">CREATIVE CONSOLE</text>
+<text x="846" y="171" class="ser" font-size="30" fill="#fff4f7">Ideas → Systems</text>
+<path d="M846 192H1090" stroke="#8d385a" opacity=".6"/>
+<g class="m" font-size="12" fill="#cbb3bd"><text x="846" y="225">01  DESIGN</text><text x="846" y="253">02  BUILD</text><text x="846" y="281">03  REFINE</text></g>
+<g fill="#d98aa9"><circle cx="1082" cy="221" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="1082" cy="249" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/></circle><circle cx="1082" cy="277" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle></g>
+</g>
+<text x="62" y="397" class="m" font-size="10" letter-spacing="2" fill="#896b78">PROFILE / 2026</text>
+<text x="1138" y="397" text-anchor="end" class="m" font-size="10" letter-spacing="2" fill="#896b78">EST. IN THE DIGITAL PADDOCK</text>
+<rect x=".5" y=".5" width="1199" height="439" rx="19.5" fill="none" stroke="#d98aa9" stroke-opacity=".25"/>
+</svg>
