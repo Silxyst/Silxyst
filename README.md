@@ -140,8 +140,8 @@ Every project I build is designed to make virtual racing and streaming feel **mo
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Silxyst&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff&rank_icon=github&custom_title=Silxyst%20Stats" alt="Silxyst GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Silxyst&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top languages" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=Silxyst&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff&rank_icon=github&custom_title=Silxyst%20Stats" alt="Silxyst GitHub stats" />
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Silxyst&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
