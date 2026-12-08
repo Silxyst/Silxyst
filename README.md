@@ -1,32 +1,41 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090b12,45:171c2e,100:34466a&height=180&section=header&text=SILXYST&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=SIMRACING%20%E2%80%A2%20SOFTWARE%20%E2%80%A2%203D&descAlignY=61&descSize=15&animation=fadeIn" width="100%" alt="Silxyst profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff72c6,35:9d7bff,70:54d9ff,100:ffb7e8&height=210&section=header&text=SILXYST&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=✦%20DIGITAL%20DREAMS%20%2F%2F%20SIMRACING%20%2F%2F%20CREATIVE%20CODE%20✦&descAlignY=62&descSize=14&animation=twinkling" width="100%" alt="Y2K Silxyst banner"/>
 
-<img src="https://github.com/Silxyst.png" width="112" alt="Silxyst avatar"/>
+<img src="https://github.com/Silxyst.png" width="125" alt="Silxyst avatar"/>
 
-### SILXYST
+# ✧ SILXYST ✧
+
 **Creator · Simracing · Developer**
 
-[![YouTube](https://img.shields.io/badge/YouTube-181824?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@sil_xyst)
-[![Twitch](https://img.shields.io/badge/Twitch-181824?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/sil_xyst)
-[![Instagram](https://img.shields.io/badge/Instagram-181824?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/sill.xyst)
-[![Linktree](https://img.shields.io/badge/Links-181824?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/SilXyst)
+<img src="https://readme-typing-svg.demolab.com?font=DotGothic16&size=17&duration=2800&pause=900&color=FF8BD8&center=true&vCenter=true&width=520&lines=Welcome+to+my+little+digital+world+%E2%9C%A6;Making+things+with+code+and+creativity;Motorsport+%E2%80%A2+Anime+%E2%80%A2+Technology" alt="Animated intro"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=A9B8FF&center=true&vCenter=true&width=620&lines=Building+tools+for+simracing;Turning+ideas+into+digital+experiences;Code+%2B+Design+%2B+Motorsport)](https://git.io/typing-svg)
+[![YouTube](https://img.shields.io/badge/YouTube-ffb6e6?style=for-the-badge&logo=youtube&logoColor=171322)](https://www.youtube.com/@sil_xyst)
+[![Twitch](https://img.shields.io/badge/Twitch-c9b8ff?style=for-the-badge&logo=twitch&logoColor=171322)](https://www.twitch.tv/sil_xyst)
+[![Instagram](https://img.shields.io/badge/Instagram-9beaff?style=for-the-badge&logo=instagram&logoColor=171322)](https://www.instagram.com/sill.xyst)
+[![Links](https://img.shields.io/badge/Links-ffe0a8?style=for-the-badge&logo=linktree&logoColor=171322)](https://linktr.ee/SilXyst)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff8bd8,50:9b8cff,100:73e5ff&height=2&section=header" width="88%" alt="divider"/>
 
 </div>
 
----
+## ♡ ABOUT ME
 
-## ABOUT
+> *A little bit of code, a little bit of speed, and a whole lot of imagination.*
 
 I create tools, mods and visual experiences around **Assetto Corsa**, simracing and digital production.
 
-- 🏁 Race systems, HUDs and broadcast tools
-- 🎨 3D modeling, visual design and in-game tools
-- 💻 Lua, Python and desktop applications
+✦ Race systems, HUDs & broadcast tools  
+✦ 3D modeling, visual design & in-game tools  
+✦ Lua, Python & desktop applications
 
-## SELECTED WORK
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=lua,python,blender,git,github,windows,vscode&theme=light" alt="Tech stack icons"/>
+
+</div>
+
+## ✧ PROJECT SHOWCASE
 
 <table>
 <tr>
@@ -36,11 +45,11 @@ I create tools, mods and visual experiences around **Assetto Corsa**, simracing 
 <img src="https://raw.githubusercontent.com/Silxyst/obs-ghost-chat/main/assets/obs-ghost-chat-hero.svg" width="100%" alt="OBS Ghost Chat preview"/>
 </a>
 
-### 👻 OBS Ghost Chat
+### 👾 OBS Ghost Chat
 
-In-game chat overlay, visible to the driver and excluded from compatible captures.
+An in-game chat overlay designed for simracing streams.
 
-[View repository ↗](https://github.com/Silxyst/obs-ghost-chat)
+[OPEN PROJECT ↗](https://github.com/Silxyst/obs-ghost-chat)
 
 </td>
 <td width="50%" valign="top">
@@ -49,11 +58,11 @@ In-game chat overlay, visible to the driver and excluded from compatible capture
 <img src="https://raw.githubusercontent.com/Silxyst/RACE.TV/master/docs/race-hero.svg" width="100%" alt="RACE.TV preview"/>
 </a>
 
-### 🏎️ RACE.TV
+### 🏁 RACE.TV
 
-Broadcast HUD for Assetto Corsa, with multiclass tools and 19 OBS-ready windows.
+Broadcast HUD for Assetto Corsa, with multiclass tools and OBS-ready windows.
 
-[View repository ↗](https://github.com/Silxyst/RACE.TV)
+[OPEN PROJECT ↗](https://github.com/Silxyst/RACE.TV)
 
 </td>
 </tr>
@@ -64,11 +73,11 @@ Broadcast HUD for Assetto Corsa, with multiclass tools and 19 OBS-ready windows.
 <img src="https://raw.githubusercontent.com/Silxyst/ApexFlow/master/assets/apex-hero.svg" width="100%" alt="ApexFlow preview"/>
 </a>
 
-### 🧠 ApexFlow
+### ✦ ApexFlow
 
-AI and race-control systems for Assetto Corsa, focused on strategy and race management.
+AI and race-control systems focused on strategy and race management.
 
-[View repository ↗](https://github.com/Silxyst/ApexFlow)
+[OPEN PROJECT ↗](https://github.com/Silxyst/ApexFlow)
 
 </td>
 <td width="50%" valign="top">
@@ -79,58 +88,40 @@ AI and race-control systems for Assetto Corsa, focused on strategy and race mana
 
 ### 🎨 PaintShop Fix
 
-A community fix for in-game painting, with layers, autosave and project files.
+In-game painting tools, with layers, autosave and project files.
 
-[View repository ↗](https://github.com/Silxyst/PaintShop-Fix)
+[OPEN PROJECT ↗](https://github.com/Silxyst/PaintShop-Fix)
 
 </td>
 </tr>
 </table>
 
-## MORE FROM THE WORKSHOP
-
 <div align="center">
 
-<a href="https://github.com/Silxyst/LumiDRS">
-<img src="https://img.shields.io/badge/LumiDRS-DRS%20Assistant-202638?style=for-the-badge" alt="LumiDRS"/>
-</a>
-<a href="https://github.com/Silxyst/AC-Engineer-Sally">
-<img src="https://img.shields.io/badge/AC%20Engineer%20Sally-Race%20Engineer-202638?style=for-the-badge" alt="AC Engineer Sally"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff8bd8,50:9b8cff,100:73e5ff&height=2&section=header" width="88%" alt="divider"/>
 
-</div>
+## ♡ MORE PROJECTS
 
-## TOOLBOX
+[![LumiDRS](https://img.shields.io/badge/✦_LumiDRS-DRS_Assistant-ffb6e6?style=for-the-badge&labelColor=28203c)](https://github.com/Silxyst/LumiDRS)
+[![AC Engineer Sally](https://img.shields.io/badge/✦_AC_Engineer_Sally-Race_Engineer-c9b8ff?style=for-the-badge&labelColor=28203c)](https://github.com/Silxyst/AC-Engineer-Sally)
 
-<div align="center">
+## ✧ GITHUB STATS
 
-<img src="https://skillicons.dev/icons?i=lua,python,blender,git,github,windows,vscode&theme=dark" alt="Lua, Python, Blender, Git, GitHub, Windows and VS Code"/>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=Silxyst&show_icons=true&hide_border=true&bg_color=171322&title_color=ff9bdc&text_color=f4eaff&icon_color=82e8ff&rank_icon=github" alt="GitHub stats"/>
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Silxyst&layout=compact&hide_border=true&bg_color=171322&title_color=ff9bdc&text_color=f4eaff&langs_count=6" alt="Top languages"/>
 
-![Assetto Corsa](https://img.shields.io/badge/Assetto_Corsa-202638?style=flat-square)
-![OBS Studio](https://img.shields.io/badge/OBS_Studio-202638?style=flat-square&logo=obsstudio&logoColor=white)
-![PySide6](https://img.shields.io/badge/PySide6-202638?style=flat-square&logo=qt&logoColor=white)
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Silxyst&hide_border=true&background=171322&ring=ff9bdc&fire=82e8ff&currStreakLabel=ff9bdc&sideLabels=f4eaff&currStreakNum=ffffff&sideNums=ffffff&dates=b9a9ca" alt="Contribution streak"/>
 
-</div>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Silxyst&bg_color=171322&color=f4eaff&line=ff9bdc&point=82e8ff&area=true&hide_border=true" alt="Contribution activity graph"/>
 
-## GITHUB ACTIVITY
+<img src="https://github-profile-trophy.vercel.app/?username=Silxyst&theme=discord&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies"/>
 
-<div align="center">
+<br/>
 
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=Silxyst&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a9b8ff&text_color=c9d1d9&icon_color=a9b8ff&rank_icon=github" alt="GitHub stats"/>
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Silxyst&layout=compact&hide_border=true&bg_color=0d1117&title_color=a9b8ff&text_color=c9d1d9&langs_count=6" alt="Top languages"/>
+![Profile views](https://komarev.com/ghpvc/?username=Silxyst&label=VISITORS&color=ff8bd8&style=flat-square)
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Silxyst&hide_border=true&background=0d1117&ring=a9b8ff&fire=a9b8ff&currStreakLabel=a9b8ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="Contribution streak"/>
+*✧ Stay curious. Keep creating. Dream in pixels. ✧*
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Silxyst&bg_color=0d1117&color=c9d1d9&line=8b9cff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=Silxyst&theme=onestar&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies"/>
-
-</div>
-
-<div align="center">
-
-![Profile views](https://komarev.com/ghpvc/?username=Silxyst&label=PROFILE%20VIEWS&color=6875c5&style=flat-square)
-
-*「 The next creation is always in progress. 」*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff72c6,35:9d7bff,70:54d9ff,100:ffb7e8&height=90&section=footer" width="100%" alt="Y2K footer"/>
 
 </div>
